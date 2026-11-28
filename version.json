@@ -6,9 +6,9 @@
     "publisher":  "CN=ESP32AIControl",
     "minOsVersion":  "10.0.10586.0",
     "architecture":  "ARM",
-    "version":  "1.0.0.17",
+    "version":  "1.0.0.20",
     "package":  "app.appxbundle",
-    "sha256":  "4b5c21f7dc8677629b2808cea562bd8a66dfe0d0c1e39e67d53565a5e9b813d7",
+    "sha256":  "7d80fd8948b70b439d2f297be89372c21673a4fec91e4f96336657516f8fe4f7",
     "enabled":  true,
-    "releaseNotes":  "Debug build 1.0.0.17 published; OTA updates are enabled."
+    "releaseNotes":  "Debug build 1.0.0.20 published; OTA updates are enabled."
 }

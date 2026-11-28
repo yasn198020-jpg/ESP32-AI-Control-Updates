@@ -9,6 +9,6 @@
     "version":  "1.0.0.6",
     "package":  "app.appxbundle",
     "sha256":  "89ee995a0c9dc8f09e1fa13e6e92cf665894de24adfc24405ac66099131eed78",
-    "enabled":  false,
-    "releaseNotes":  "Debug build 1.0.0.6 published locally; OTA remains disabled pending device testing."
+    "enabled":  true,
+    "releaseNotes":  "Debug build 1.0.0.6 published locally; OTA enabled for device testing."
 }

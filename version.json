@@ -3,8 +3,8 @@
     "channel":  "android-5.1.1",
     "packageName":  "com.yasn198020.aicontrol4",
     "minSdk":  22,
-    "versionCode":  5430,
+    "versionCode":  5431,
     "versionName":  "5.1.1-vosk",
     "apk":  "app.apk",
-    "sha256":  "71229863d963f57d470f2f33d3673eeb4ace683ff7858a8cfde7221eff9891a7"
+    "sha256":  "99ca9c7e31be528665f652749f49ebe79feeb4d3c7481ddc02a6782ea37343c4"
 }
